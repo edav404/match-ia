@@ -1,0 +1,1 @@
+"""App principal de compatibilidad y matchmaking."""
